@@ -1,4 +1,5 @@
 # Python-generated files
+
 __pycache__/
 *.py[oc]
 build/
@@ -8,3 +9,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+#DS store
+.DS_Store
